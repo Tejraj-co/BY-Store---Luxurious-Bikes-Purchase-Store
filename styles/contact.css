@@ -1,0 +1,303 @@
+.contact-detail p {
+    width: 500px;
+    background-color: #D0E8EF;
+    display: inline-block;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 10px 50px;
+    font-weight: bold;
+}
+
+.contact-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-detail .message-text {
+    padding: 40px 50px;
+    display: inline-block;
+}
+
+.login-btn a {
+    font-size: 12px;
+}
+
+.login-btn {
+    width: 150px;
+    height: 35px;
+}
+
+.contact-box {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 35px;
+    align-items: center;
+}
+
+.contact-detail-text p {
+    font-size: 48px;
+    font-weight: bold;
+
+
+}
+
+.contact-to-us {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.solve-query p {
+    background-color: #D0E8EF;
+    display: inline-block;
+    padding: 20px 50px;
+    
+}
+
+.location-image img {
+    width: 315px;
+    border: solid black 2px;
+}
+
+.our-detail {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.location-contact {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.contact-to-us {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.last-align {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.all-contact-detail {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0px 140px;
+    align-items: center;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    .all-contact-detail {
+        padding: 0px 80px;
+    }
+    
+    .contact-detail-text p {
+        font-size: 42px;
+    }
+    
+    .contact-detail p {
+        width: 450px;
+        padding: 10px 40px;
+    }
+    
+    .contact-detail .message-text {
+        padding: 35px 40px;
+    }
+    
+    .solve-query p {
+        padding: 18px 40px;
+    }
+    
+    .location-image img {
+        width: 280px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .all-contact-detail {
+        padding: 0px 50px;
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+    }
+    
+    .contact-detail-text p {
+        font-size: 36px;
+        text-align: center;
+    }
+    
+    .contact-detail p {
+        width: 400px;
+        padding: 10px 30px;
+    }
+    
+    .contact-detail .message-text {
+        padding: 30px 30px;
+    }
+    
+    .solve-query p {
+        padding: 15px 30px;
+    }
+    
+    .location-image img {
+        width: 250px;
+    }
+    
+    .contact-to-us {
+        align-items: center;
+        gap: 40px;
+    }
+    
+    .our-detail {
+        align-items: center;
+    }
+    
+    .location-contact {
+        align-items: flex-start;
+    }
+
+    .location-contact p {
+        align-self: self-start;
+    }
+    
+    .contact-box {
+        gap: 30px;
+    }
+    
+    .last-align {
+        gap: 40px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .all-contact-detail {
+        padding: 0px 30px;
+        gap: 30px;
+    }
+    
+    .contact-detail-text p {
+        font-size: 30px;
+    }
+    
+    .contact-detail p {
+        width: 350px;
+        padding: 8px 25px;
+    }
+    
+    .contact-detail .message-text {
+        padding: 25px 25px;
+    }
+    
+    .solve-query p {
+        padding: 12px 25px;
+    }
+    
+    .location-image img {
+        width: 220px;
+    }
+    
+    .contact-to-us {
+        gap: 30px;
+    }
+    
+    .contact-box {
+        gap: 25px;
+    }
+    
+    .last-align {
+        gap: 30px;
+    }
+    
+    .login-btn {
+        width: 130px;
+        height: 30px;
+    }
+    
+    .login-btn a {
+        font-size: 11px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .all-contact-detail {
+        padding: 0px 40px;
+        gap: 25px;
+    }
+    
+    .contact-detail-text p {
+        font-size: 24px;
+    }
+    
+    .contact-detail p {
+        width: 300px;
+        padding: 6px 40px;
+    }
+    
+    .contact-detail .message-text {
+        padding: 20px 40px;
+    }
+    
+    .solve-query p {
+        padding: 10px 40px;
+    }
+    
+    .location-image img {
+        width: 180px;
+    }
+    
+    .contact-to-us {
+        gap: 25px;
+    }
+    
+    .contact-box {
+        gap: 20px;
+    }
+    
+    .last-align {
+        gap: 25px;
+    }
+    
+    .login-btn {
+        width: 120px;
+        height: 28px;
+    }
+    
+    .login-btn a {
+        font-size: 10px;
+    }
+    
+    .contact-detail {
+        gap: 15px;
+    }
+    
+    .our-detail {
+        gap: 8px;
+    }
+    
+    .location-contact {
+        gap: 15px;
+    }
+
+    #small-text {
+        font-size: 14px;
+        text-align: center;
+    }
+}

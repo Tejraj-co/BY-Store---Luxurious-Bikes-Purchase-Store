@@ -1,0 +1,561 @@
+.bike img {
+    height: 470px;
+    width: 715px;
+    position: relative;
+    top: 25px;
+    right: -500px;
+}
+
+.text {
+    height: 256px;
+    width: 707px;
+    gap: 29px;
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.big_text {
+    font-size: 64px;
+    font-weight: bold;
+}
+
+.medium_text {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.first_content {
+    padding: 0px 180px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.model_bikes {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.bike_model img {
+    width: 330px;
+    height: 250x;
+}
+
+hr {
+    width: 300px;
+    
+}
+
+.Model_icon {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 5px;
+}
+.Model_icon p {
+    font-size: 15px;
+}
+
+.Combine {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.normal_text {
+    font-size: 16px;
+}
+
+.Combine_text {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 30px;
+}
+
+.contain {
+    width: 315px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.contain_box {
+    width: 315px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.milauni {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0px 140px;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 0px 140px;
+    gap: 100px;
+}
+
+.second_content {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.ktm-logo img {
+    height: auto;
+    width: 200px;
+}
+
+.honda-logo img {
+    height: 200px;
+    width: auto;
+}
+
+.royal-logo img {
+    height: 200px;
+    width: auto;
+}
+
+.brand-logo {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0px 140px;
+    gap: 345px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.top_brands {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 130px;
+}
+
+.faq-text{
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.faq-text-combine {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.faq-image img {
+    width: 200px;
+    height: auto;
+}
+
+.faq {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 140px;
+}
+
+.contact-text {
+    background-color: #D3C7CC;
+    width: 290px;
+    height: 55px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ride {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 210px;
+    padding: 0px 140px;
+}
+
+.book {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.book-text h1 {
+    padding: 0px 140px;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-drive-ride {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: baseline;
+    gap: 40px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    .first_content {
+        padding: 0px 100px;
+    }
+    
+    .milauni {
+        padding: 0px 100px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    
+    .brand-logo {
+        padding: 0px 100px;
+        gap: 200px;
+    }
+    
+    .faq {
+        padding: 0px 100px;
+        gap: 200px;
+    }
+    
+    .ride {
+        padding: 0px 100px;
+        gap: 150px;
+    }
+    
+    .book-text h1 {
+        padding: 0px 100px;
+    }
+    
+    .bike img {
+        width: 600px;
+        right: -400px;
+    }
+    
+    .text {
+        width: 600px;
+    }
+    
+    .big_text {
+        font-size: 56px;
+    }
+    
+    .medium_text {
+        font-size: 28px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .first_content {
+        padding: 0px 50px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .bike img {
+        width: 500px;
+        right: 0;
+        position: static;
+        margin-top: 20px;
+    }
+    
+    .text {
+        position: static;
+        width: 100%;
+        height: auto;
+        justify-content: center;
+    }
+    
+    .big_text {
+        font-size: 48px;
+    }
+    
+    .medium_text {
+        font-size: 24px;
+    }
+    
+    .milauni {
+        padding: 0px 50px;
+        gap: 50px;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .Combine {
+        gap: 30px;
+    }
+    
+    .brand-logo {
+        padding: 0px 50px;
+        gap: 100px;
+        justify-content: center;
+    }
+    
+    .faq {
+        padding: 0px 50px;
+        gap: 100px;
+        flex-direction: column;
+    }
+    
+    .ride {
+        padding: 0px 50px;
+        gap: 50px;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .book-text h1 {
+        padding: 0px 50px;
+        text-align: center;
+    }
+    
+    .main-content {
+        gap: 80px;
+    }
+    
+    .top_brands {
+        gap: 50px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .first_content {
+        padding: 0px 30px;
+    }
+    
+    .bike img {
+        width: 400px;
+    }
+    
+    .big_text {
+        font-size: 40px;
+    }
+    
+    .medium_text {
+        font-size: 20px;
+    }
+
+    .normal_text {
+        font-size: 15px;
+    }
+    
+    .milauni {
+        padding: 0px 30px;
+        gap: 30px;
+    }
+    
+    .Combine {
+        gap: 20px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .Combine_text {
+        display: flex;
+        flex-direction: row;
+    }
+    
+    .contain, .contain_box {
+        width: 280px;
+    }
+    
+    .bike_model img {
+        width: 280px;
+    }
+    
+    .brand-logo {
+        padding: 0px 30px;
+        gap: 50px;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .ktm-logo img, .honda-logo img, .royal-logo img {
+        width: 150px;
+        height: auto;
+    }
+    
+    .faq {
+        padding: 0px 30px;
+        gap: 50px;
+    }
+    
+    .faq-image img {
+        width: 150px;
+    }
+    
+    .ride {
+        padding: 0px 30px;
+        gap: 30px;
+    }
+    
+    .book-text h1 {
+        padding: 0px 30px;
+    }
+    
+    .contact-text {
+        width: 250px;
+        height: 50px;
+        font-size: 18px;
+    }
+    
+    .main-content {
+        gap: 60px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .first_content {
+        padding: 0px 40px;
+    }
+    
+    .bike img {
+        width: 300px;
+        height: auto;
+    }
+
+    .model_bikes {
+        padding: 0px 40px;
+    }
+    
+    .big_text {
+        font-size: 20px;
+    }
+    
+    .medium_text {
+        font-size: 18px;
+    }
+
+    #small-text {
+        font-size: 14px;
+        text-align: center;
+    }
+    
+    .milauni {
+        padding: 0px 20px;
+        gap: 20px;
+    }
+    
+    .contain, .contain_box {
+        width: 250px;
+    }
+    
+    .bike_model img {
+        width: 250px;
+    }
+    
+    .hr {
+        width: 250px;
+    }
+    
+    .brand-logo {
+        padding: 0px 20px;
+        gap: 30px;
+    }
+    .brand-text {
+        padding: 0px 40px;
+    }
+
+    .faq-heading {
+        font-size: 24px
+    }
+
+    .ktm-logo img, .honda-logo img, .royal-logo img {
+        width: 120px;
+    }
+    
+    .faq {
+        padding: 0px 40px;
+        gap: 80px;
+    }
+    
+    .faq-image img {
+        width: 270px;
+        align-items: center;
+    }
+
+    .faq-text-combine {
+        align-items: flex-start;
+        padding: 0px 40px;
+    }
+    
+    .faq-text {
+        font-size: 16px;
+        align-items: flex-start;
+    }
+    
+    .ride {
+        padding: 0px 20px;
+        gap: 20px;
+    }
+    
+    .contact-text {
+        width: 220px;
+        height: 45px;
+        font-size: 16px;
+    }
+    
+    .main-content {
+        gap: 40px;
+    }
+    
+    .top_brands {
+        gap: 30px;
+    }
+    
+    .second_content {
+        gap: 30px;
+        padding: 0px 20px;
+    }
+    
+    .book {
+        gap: 30px;
+    }
+    
+    .book-drive-ride {
+        gap: 30px;
+        padding: 0px 40px;
+        align-items: center;
+    }
+}

@@ -1,0 +1,374 @@
+.reset-btn a {
+    width: 100px;
+    height: 50px;
+    background-color: #007BFF;
+    padding: 10px 15px;
+    font-size: 20px;
+    border-radius: 7px;
+    color: white;
+}
+
+.search p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.search-reset {
+    width: 330px;
+    border: solid black 2px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 70px;
+    padding: 20px 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.box-with-option a i {
+    transform: rotate(-90deg);
+    width: 10px;
+    height: 10px;
+    color: black;
+}
+
+.box-with-option {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 270px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #D0E8EF;
+    padding: 10px 30px;
+}
+
+.box-with-option p {
+    font-size: 24px;
+}
+
+.search-option {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: solid black 2px;
+    width: 330px;
+    padding: 20px 30px;
+}
+
+.search-bikes {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.bike-sale {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.hori hr {
+    width: 700px;
+}
+
+hr {
+    width: 300px;
+}
+
+.text-for-brand {
+    font-size: 48px;
+}
+
+.image-size img {
+    width: 300px;
+}
+
+.text-heading-size {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.combine-text-icon {
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+}
+
+.icon-text-size {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.adjust-all-text-icon {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 50px;
+}
+
+.combine-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.combine-with-image {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 15px;
+}
+
+.first-line {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 120px;
+}
+
+.ktm-all-bikes-pic {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 70px;
+}
+
+.ktm-brand {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 0px 0px 50px 0px;
+}
+
+.all-contain {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.all-components {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0px 140px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    .all-components {
+        padding: 0px 80px;
+    }
+    
+    .bike-sale, .text-for-brand {
+        font-size: 42px;
+    }
+    
+    .hori hr {
+        width: 600px;
+    }
+    
+    .first-line {
+        gap: 80px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .all-components {
+        padding: 0px 50px;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+    
+    .search-reset, .search-option {
+        width: 400px;
+    }
+    
+    .box-with-option {
+        width: 350px;
+    }
+    
+    .bike-sale, .text-for-brand {
+        font-size: 36px;
+        text-align: center;
+    }
+    
+    .hori hr {
+        width: 500px;
+    }
+    
+    .first-line {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .adjust-all-text-icon {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .ktm-all-bikes-pic {
+        align-items: center;
+        gap: 50px;
+    }
+    
+    .ktm-brand {
+        gap: 40px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .all-components {
+        padding: 0px 30px;
+        gap: 30px;
+    }
+    
+    .search-reset, .search-option {
+        width: 350px;
+    }
+    
+    .box-with-option {
+        width: 300px;
+        padding: 10px 20px;
+    }
+    
+    .box-with-option p {
+        font-size: 20px;
+    }
+    
+    .search p {
+        font-size: 20px;
+    }
+    
+    .reset-btn a {
+        width: 90px;
+        height: 45px;
+        font-size: 18px;
+        padding: 8px 12px;
+    }
+    
+    .bike-sale, .text-for-brand {
+        font-size: 30px;
+    }
+    
+    .hori hr {
+        width: 400px;
+    }
+    
+    .image-size img {
+        width: 250px;
+    }
+    
+    .text-heading-size {
+        font-size: 20px;
+    }
+    
+    .ktm-all-bikes-pic {
+        gap: 40px;
+    }
+    
+    .ktm-brand {
+        gap: 30px;
+    }
+    
+    .all-contain {
+        gap: 25px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .all-components {
+        padding: 0px 40px;
+        gap: 25px;
+    }
+    
+    .search-reset, .search-option {
+        width: 300px;
+        padding: 15px 25px;
+    }
+    
+    .search-reset {
+        gap: 40px;
+    }
+    
+    .box-with-option {
+        width: 250px;
+        padding: 8px 15px;
+    }
+    
+    .box-with-option p {
+        font-size: 18px;
+    }
+    
+    .search p {
+        font-size: 18px;
+    }
+    
+    .reset-btn a {
+        width: 80px;
+        height: 40px;
+        font-size: 16px;
+        padding: 6px 10px;
+    }
+    
+    .bike-sale, .text-for-brand {
+        font-size: 24px;
+    }
+    
+    .hori hr {
+        width: 300px;
+    }
+    
+    .image-size img {
+        width: 200px;
+    }
+    
+    .text-heading-size {
+        font-size: 18px;
+    }
+    
+    .icon-text-size {
+        font-size: 12px;
+    }
+    
+    .combine-text-icon {
+        gap: 3px;
+    }
+    
+    .ktm-all-bikes-pic {
+        gap: 30px;
+    }
+    
+    .ktm-brand {
+        gap: 25px;
+    }
+    
+    .all-contain {
+        gap: 20px;
+    }
+    
+    .search-bikes {
+        gap: 25px;
+    }
+
+    #small-text {
+        font-size: 14px;
+        text-align: center;
+    }
+}

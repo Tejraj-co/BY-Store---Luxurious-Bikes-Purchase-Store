@@ -1,0 +1,389 @@
+.about-bystore {
+    font-size: 64px;
+    font-weight: bold;
+    display: flex;
+}
+
+.about-image img {
+    width: 350px;
+    height: 380px;
+}
+
+.about-story {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.story-defination {
+    font-size: 24px;
+    display: flex;
+    text-align: justify;
+}
+
+.about-story-defination {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.after-about {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 30px;
+}
+
+.vision {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.vision-defination {
+    font-size: 24px;
+    display: flex;
+    text-align: justify;
+}
+
+.about-vision-defination {
+    display: flex;
+    flex-direction: column;
+    /* width: 500px; */
+    gap: 20px;
+}
+
+.mission {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.mission-defination {
+    font-size: 24px;
+    display: flex;
+    text-align: justify;
+}
+
+.about-mission-defination {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.combine-mission-vision {
+    display: flex;
+    justify-content: space-between;
+    gap: 140px;
+}
+
+.combine-first {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0px 140px;
+    gap: 50px;
+}
+
+.choose {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.def-choose p {
+    font-size: 24px;
+}
+
+.def-choose {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.why-choose {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ready-ride {
+    font-size: 24px;
+    max-width: 1000px;
+    display: flex;
+    align-items: center;
+}
+
+.visit {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.explore {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 140px;
+    align-items: flex-start;
+    gap: 150px;
+    justify-content: center;
+}
+
+.members-profile img {
+    width: 300px;
+    height: 230px;
+}
+
+.members-name h3 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.members-name {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-name {
+    display: flex;
+    flex-direction: column;
+}
+
+.members-profile-name {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+}
+
+.team-text {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.team-members {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 0px 140px;
+    gap: 60px;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    .combine-first {
+        padding: 0px 80px;
+    }
+    
+    .explore {
+        padding: 0px 80px;
+    }
+    
+    .team-members {
+        padding: 0px 80px;
+    }
+    
+    .about-bystore {
+        font-size: 56px;
+    }
+    
+    .about-story, .vision, .mission, .choose, .team-text {
+        font-size: 42px;
+    }
+    
+    .combine-mission-vision {
+        gap: 100px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .combine-first {
+        padding: 0px 50px;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .explore {
+        padding: 0px 50px;
+        align-items: center;
+        gap: 100px;
+    }
+    
+    .team-members {
+        padding: 0px 50px;
+        gap: 50px;
+    }
+    
+    .about-bystore {
+        font-size: 48px;
+    }
+    
+    .about-story, .vision, .mission, .choose, .team-text {
+        font-size: 36px;
+    }
+    
+    .story-defination, .vision-defination, .mission-defination, .def-choose p, .ready-ride {
+        font-size: 20px;
+    }
+    
+    .combine-mission-vision {
+        flex-direction: column;
+        gap: 50px;
+        align-items: center;
+    }
+    
+    .after-about {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+    
+    .about-image img {
+        width: 300px;
+        height: 320px;
+    }
+    
+    .members-profile-name {
+        justify-content: center;
+        gap: 30px;
+    }
+    
+    .main-content {
+        gap: 80px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .combine-first {
+        padding: 0px 30px;
+        gap: 40px;
+    }
+    
+    .explore {
+        padding: 0px 30px;
+        gap: 80px;
+    }
+    
+    .team-members {
+        padding: 0px 30px;
+        gap: 40px;
+    }
+    
+    .about-bystore {
+        font-size: 40px;
+    }
+    
+    .about-story, .vision, .mission, .choose, .team-text {
+        font-size: 30px;
+    }
+    
+    .story-defination, .vision-defination, .mission-defination, .def-choose p, .ready-ride {
+        font-size: 18px;
+    }
+    
+    .about-image img {
+        width: 250px;
+        height: 270px;
+    }
+    
+    .members-profile img {
+        width: 250px;
+        height: 190px;
+    }
+    
+    .members-name h3 {
+        font-size: 20px;
+    }
+    
+    .combine-mission-vision {
+        gap: 40px;
+    }
+    
+    .after-about {
+        gap: 30px;
+    }
+    
+    .main-content {
+        gap: 60px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .combine-first {
+        padding: 0px 40px;
+        gap: 30px;
+    }
+    
+    .explore {
+        padding: 0px 40px;
+        gap: 60px;
+    }
+    
+    .team-members {
+        padding: 0px 40px;
+        gap: 30px;
+    }
+    
+    .about-bystore {
+        font-size: 32px;
+    }
+    
+    .about-story, .vision, .mission, .choose, .team-text {
+        font-size: 24px;
+    }
+    
+    .story-defination, .vision-defination, .mission-defination, .def-choose p, .ready-ride {
+        font-size: 16px;
+    }
+    
+    .about-image img {
+        width: 200px;
+        height: 220px;
+    }
+    
+    .members-profile img {
+        width: 200px;
+        height: 150px;
+    }
+    
+    .members-name h3 {
+        font-size: 18px;
+    }
+    
+    .combine-mission-vision {
+        gap: 30px;
+    }
+    
+    .after-about {
+        gap: 25px;
+    }
+    
+    .about-story-defination, .about-vision-defination, .about-mission-defination {
+        gap: 15px;
+    }
+    
+    .def-choose {
+        gap: 8px;
+    }
+    
+    .why-choose {
+        gap: 15px;
+    }
+    
+    .main-content {
+        gap: 40px;
+    }
+
+    #small-text {
+        font-size: 14px;
+        text-align: center;
+    }
+}

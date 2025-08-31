@@ -1,0 +1,441 @@
+.menu-brand p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu-brand a {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu-brand i {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu-brand a {
+    color: black;
+}
+
+.ktm-image img {
+    width: 700px;
+    height: auto;
+}
+
+.left-right-icons i {
+    display: inline-block;
+    border: solid black 3px;
+    padding: 2px 4px;
+    border-radius: 4px;
+    font-size: 20px;
+}
+
+.left-right-icons {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Name-price {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 70px;
+}
+
+.Name-price p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.combine-text-icon {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.all-specifics {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+hr {
+    width: 820px;
+}
+
+.buy-button a {
+    background-color: #007BFF;
+    font-size: 12px;
+    padding: 10px 250px;
+    border-radius: 4px;
+}
+
+.specifics-button {
+    border: solid black 1px;
+    width: 189px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.order-buttons {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.all-product-detail {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.model-ktm img {
+    width: 326px;
+}
+
+.combine-text-icon-small {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.all-content {
+    display: flex;
+    padding: 0px 140px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.model-with-icon {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.with-specifics {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.other-bikes hr {
+    width: 336px;
+}
+
+.spaces-text {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.bike-name {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.product-view-all-btn a {
+    background-color: #007BFF;
+    font-size: 12px;
+    padding: 10px 17px;
+    border-radius: 4px;
+}
+
+.second-part {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 30px;
+    align-items: center;
+}
+
+.last-work {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+}
+
+.image-align {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    .all-content {
+        padding: 0px 80px;
+    }
+    
+    .ktm-image img {
+        width: 600px;
+    }
+    
+    hr {
+        width: 700px;
+    }
+    
+    .buy-button a {
+        padding: 10px 200px;
+    }
+    
+    .Name-price {
+        gap: 50px;
+    }
+    
+    .Name-price p {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .all-content {
+        padding: 0px 50px;
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .ktm-image img {
+        width: 500px;
+    }
+    
+    hr {
+        width: 500px;
+    }
+    
+    .buy-button a {
+        padding: 10px 150px;
+    }
+    
+    .order-buttons {
+        flex-direction: row;
+        gap: 15px;
+        align-items: center;
+    }
+    
+    .specifics-button {
+        width: 200px;
+    }
+    
+    .Name-price {
+        gap: 30px;
+        justify-content: flex-start;
+    }
+    
+    .Name-price p {
+        font-size: 20px;
+    }
+    
+    .all-specifics {
+        justify-content: space-between;
+    }
+    
+    .second-part {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    .other-bikes {
+        width: 300px;
+    }
+    
+    .other-bikes hr {
+        width: 280px;
+    }
+    
+    .model-ktm img {
+        width: 280px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .all-content {
+        padding: 0px 30px;
+        gap: 30px;
+    }
+    
+    .menu-brand p {
+        font-size: 20px;
+    }
+    
+    .menu-brand a {
+        gap: 15px;
+    }
+    
+    .ktm-image img {
+        width: 400px;
+    }
+    
+    hr {
+        width: 400px;
+    }
+    
+    .buy-button a {
+        padding: 10px 100px;
+        font-size: 11px;
+    }
+    
+    .Name-price {
+        gap: 20px;
+        flex-direction: row;
+        align-items: center;
+    }
+    
+    .Name-price p {
+        font-size: 18px;
+    }
+    
+    .all-specifics {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .combine-text-icon {
+        gap: 8px;
+    }
+    
+    .left-right-icons i {
+        font-size: 18px;
+        padding: 1px 3px;
+    }
+    
+    .second-part {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .other-bikes {
+        width: 100%;
+        max-width: 350px;
+    }
+    
+    .other-bikes hr {
+        width: 100%;
+    }
+    
+    .model-ktm img {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .last-work {
+        gap: 50px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .all-content {
+        padding: 0px 40px;
+        gap: 25px;
+    }
+    
+    .menu-brand p {
+        font-size: 18px;
+    }
+    
+    .menu-brand a {
+        gap: 10px;
+    }
+    
+    .menu-brand i {
+        font-size: 18px;
+    }
+    
+    .ktm-image img {
+        width: 300px;
+    }
+    
+    hr {
+        width: 329px;
+    }
+    
+    .buy-button a {
+        padding: 8px 45px;
+        font-size: 10px;
+    }
+    
+    .specifics-button {
+        width: 160px;
+        height: 30px;
+        font-size: 12px;
+    }
+    
+    .Name-price p {
+        font-size: 16px;
+    }
+    
+    .all-specifics {
+        gap: 12px;
+    }
+    
+    .combine-text-icon {
+        gap: 6px;
+    }
+    
+    .left-right-icons i {
+        font-size: 16px;
+        padding: 1px 2px;
+    }
+    
+    .bike-name {
+        font-size: 16px;
+    }
+    
+    .combine-text-icon-small {
+        gap: 3px;
+    }
+    
+    .icon-text-size {
+        font-size: 10px;
+    }
+    
+    .other-bikes hr {
+        width: 100%;
+    }
+    
+    .model-ktm img {
+        width: 100%;
+        max-width: 250px;
+    }
+    
+    .last-work {
+        gap: 40px;
+    }
+    
+    .product-view-all-btn a {
+        font-size: 11px;
+        padding: 8px 15px;
+    }
+
+    #small-text {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .k-garxas {
+        font-size: 10px;
+    }
+}
